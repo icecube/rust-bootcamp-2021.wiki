@@ -8,3 +8,5 @@ Students:
 * [Kevin Meagher - UW Madison](https://github.com/kjmeagher)
 * [Alex Olivas - UMD](https://github.com/olivas)
 * [Ric Evans - UW Madison](https://github.com/ric-evans)
+* [Brian Clark - MSU](https://github.com/clark2668)
+
