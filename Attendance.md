@@ -3,3 +3,4 @@ Instructors:
 
 Students:
 * [Dave Glowacki - UW Madison](https://github.com/dglo)
+* [nega](https://github.com/nega0)
