@@ -2,3 +2,4 @@ Instructors:
 * [David Schultz - UW Madison](https://github.com/dsschult)
 
 Students:
+* [Dave Glowacki - UW Madison](https://github.com/dglo)
