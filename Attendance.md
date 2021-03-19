@@ -6,3 +6,4 @@ Students:
 * [nega](https://github.com/nega0)
 * [Patrick Meade - UW Madison](https://github.com/blinkdog)
 * [Kevin Meagher - UW Madison](https://github.com/kjmeagher)
+* [Alex Olivas - UMD](https://github.com/olivas)
