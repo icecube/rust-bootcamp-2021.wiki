@@ -12,3 +12,4 @@ Students:
 * [Martina Karl - TUM](https://github.com/mskarl)
 * [Austin Schneider - MIT](https://github.com/austinschneider)
 * [Alan Coleman - UDel](https://github.com/colemanalan)
+* [James Bellinger - UW Madison](https://github.com/jnbellinger)
