@@ -11,4 +11,4 @@ Students:
 * [Brian Clark - MSU](https://github.com/clark2668)
 * [Martina Karl - TUM](https://github.com/mskarl)
 * [Austin Schneider - MIT](https://github.com/austinschneider)
-
+* [Alan Coleman - UDel](https://github.com/colemanalan)
