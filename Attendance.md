@@ -13,3 +13,4 @@ Students:
 * [Austin Schneider - MIT](https://github.com/austinschneider)
 * [Alan Coleman - UDel](https://github.com/colemanalan)
 * [James Bellinger - UW Madison](https://github.com/jnbellinger)
+* [Andrew Ludwig - MSU](https://github.com/aludez)
