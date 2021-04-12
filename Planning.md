@@ -47,10 +47,14 @@
 
 ## Day 7
 
-* More about Errors
-* Advanced Borrow Checker
+* Lifetimes
+* Iterators and Closures
+* Overloading Operators
 * Final Project Help
 
 ## Day 8 - Final Day
 
+* More about Errors
+* Unsafe code
+* Using a C library
 * Review Final Projects
