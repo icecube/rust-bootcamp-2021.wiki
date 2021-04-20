@@ -37,13 +37,13 @@
 * Closures
 * Threads
 * Mutexes
+* Message Passing
 * Concurrency Exercise
 
 ## Day 6
 
 * Packaging in Rust
 * Asynchronous Programming
-* Message Passing
 * Exercises and Final Project
 
 # Week 4
