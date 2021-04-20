@@ -34,13 +34,16 @@
 ## Day 5
 
 * Review Homework
-* Threads, Mutexes, and Message Passing
+* Closures
+* Threads
+* Mutexes
 * Concurrency Exercise
 
 ## Day 6
 
 * Packaging in Rust
 * Asynchronous Programming
+* Message Passing
 * Exercises and Final Project
 
 # Week 4
@@ -48,7 +51,7 @@
 ## Day 7
 
 * Lifetimes
-* Iterators and Closures
+* Iterators
 * Overloading Operators
 * Final Project Help
 
