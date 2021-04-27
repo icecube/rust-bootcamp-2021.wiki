@@ -58,6 +58,7 @@
 ## Day 8 - Final Day
 
 * More about Errors
+* Macros
 * Unsafe code
 * Using a C library
 * Review Final Projects
